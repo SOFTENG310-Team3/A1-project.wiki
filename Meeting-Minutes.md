@@ -30,4 +30,4 @@
 - Michael and Karan to pick up preferred issues when time allows
 
 ### Next Meetings:
-- Not currently planned, to schedule as required
+- Not currently planned, to be scheduled as required
