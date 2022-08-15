@@ -6,6 +6,7 @@
 ### Tasks completed:
 - Ensured everyone had forked the new repo
 - Set up Sonarlint and confirmed access to SonarCloud
+- Finalised project documentation
 - Established steps moving forward
 
 ### Next Steps:
