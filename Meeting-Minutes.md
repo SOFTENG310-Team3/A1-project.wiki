@@ -1,4 +1,4 @@
-## Sunday 14th August 2022
+## Sunday 14th August 2022 (Full Team)
 
 ### Attendees: 
 - Everyone
@@ -15,3 +15,19 @@
 ### Next Meetings:
 - Home and Rewards Screen team meeting is scheduled for immediately after this on
 - Dashboard team to meet on Monday 15th
+
+## Sunday 14th August 2022 (Home and Rewards Team)
+
+### Attendees: 
+- Michael, Sam and Karan
+
+### Tasks completed:
+- Finalised reward screen design and desired functionality
+- Discussed possible issues to break up the home and rewards screen
+
+### Next Steps:
+- Sam to address home screen issue
+- Michael and Karan to pick up preferred issues when time allows
+
+### Next Meetings:
+- Not currently planned, to schedule as required
