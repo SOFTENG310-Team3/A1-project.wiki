@@ -1,4 +1,4 @@
-## Monda 15th August 2022 (Main and Task Screen Team)
+## Monday 15th August 2022 (Main and Task Screen Team)
 
 ### Attendees: 
 - J.Z, Patrick and Ou-An
