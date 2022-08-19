@@ -47,5 +47,5 @@
 - J.Z. Patrick and Ou-An to work on the Dashboard
 
 ### Next Meetings:
-- Home and Rewards Screen team meeting is scheduled for immediately after this on
+- Home and Rewards Screen team meeting is scheduled for immediately after this one
 - Dashboard team to meet on Monday 15th
