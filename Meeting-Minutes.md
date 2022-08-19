@@ -1,3 +1,20 @@
+## Monda 15th August 2022 (Main and Task Screen Team)
+
+### Attendees: 
+- J.Z, Patrick and Ou-An
+
+### Tasks completed:
+- Reintroduce SceneBuilder, FXML and CSS
+- Create issues to be approved and assigned for each task
+- Assign one issue to each member
+
+### Next Steps:
+- Create UI for Home and Task screens (FXML and CSS)
+- Setup controllers for Home and Task screens
+
+### Next Meetings:
+- Weekend days later this week after quizzes are done
+
 ## Sunday 14th August 2022 (Full Team)
 
 ### Attendees: 
