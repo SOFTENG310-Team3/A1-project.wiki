@@ -10,6 +10,11 @@
 
 ### Contributions
 
+Contribution was split up into two groups. The task and rewards functionality. Members were as such
+
+Task: Ou-An Chuang ochu761, Patrick Oliver poli648, Jiazhi Zhou jzho987
+Reward: Michael McCormack mmcc944, Samantha Mebius samanthamebius, Karan Thakur ktha423
+
  - Ou-An Chuang ochu761
     - Add task functionality
     - Main screen design
