@@ -49,3 +49,18 @@
 ### Next Meetings:
 - Home and Rewards Screen team meeting is scheduled for immediately after this one
 - Dashboard team to meet on Monday 15th
+
+## Monday 22nd August 2022 (Full Team)
+
+### Attendees:
+Everyone
+
+### Tasks Completed
+ - Reviewed all un merged pull requests
+ - Establish next steps
+
+### Next Steps:
+ - J.Z. and Ou-An to work on completing the add task functionality
+
+### Next Meeting:
+ - Demo on Tuesday the 23rd at 1pm
