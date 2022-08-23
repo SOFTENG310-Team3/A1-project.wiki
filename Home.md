@@ -30,6 +30,7 @@ Reward: Michael McCormack mmcc944, Samantha Mebius samanthamebius, Karan Thakur 
     - Add task pop up functionality (not adding task)
  - Karan Thakur ktha423 
     - Rewards screen design
+    - Home screen functionality
  - Jiazhi Zhou jzho987
     - Add task functionality
     - Add task pop up
