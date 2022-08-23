@@ -11,12 +11,23 @@
 ### Contributions
 
  - Ou-An Chuang ochu761
-    - this
- - Michael McCormack mmcc944 
+    - Add task functionality
+    - Main screen design
+ - Michael McCormack mmcc944
+    - List of achievements showing on rewards screen
+    - Achievement done count
  - Samantha Mebius samanthamebius
+    - Home screen design
+    - Rewards screen design
+    - Created achievement class
  - Patrick Oliver poli648
+    - Add task pop up design 
+    - Add task pop up functionality (not adding task)
  - Karan Thakur ktha423 
+    - Rewards screen design
  - Jiazhi Zhou jzho987
+    - Add task functionality
+    - Add task pop up
 
 
 
