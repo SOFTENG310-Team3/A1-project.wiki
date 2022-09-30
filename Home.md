@@ -42,13 +42,20 @@ Reward: Michael McCormack mmcc944, Samantha Mebius samanthamebius, Karan Thakur 
 
 ### Team Members: 
  - Owen Eng - oeng099
- - Steven Cho - scho518
  - Seaton Cousins-Baxter - scou766
+ - Steven Cho - scho518
  - Wiktor Tumilowicz - WiktorTumilowicz
 
 ### Contributions
 
-
+ - Owen Eng
+    - 
+ - Seaton Cousins-Baxter
+    - 
+ - Steven Cho
+    - 
+ - Wiktor Tumilowicz
+    - 
 
 
 
