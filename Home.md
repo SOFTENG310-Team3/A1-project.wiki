@@ -49,13 +49,20 @@ Reward: Michael McCormack mmcc944, Samantha Mebius samanthamebius, Karan Thakur 
 ### Contributions
 
  - Owen Eng
-    - contribution
+    - Implemented editing tasks
+    - Implemented sorting by category
+    - Helped with achievement implementation
  - Seaton Cousins-Baxter
-    - contribution
+    - Implemented delete functionality
+    - Miscellaneous bugfixing
  - Steven Cho
-    - contribution
+    - Miscellaneous refactoring
+    - Pair-programming help
+    - Wiki documentation
  - Wiktor Tumilowicz
-    - contribution
+    - Fixed dates bug
+    - Implemented achievements
+
 
 
 
