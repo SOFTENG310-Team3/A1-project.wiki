@@ -49,13 +49,13 @@ Reward: Michael McCormack mmcc944, Samantha Mebius samanthamebius, Karan Thakur 
 ### Contributions
 
  - Owen Eng
-    - 
+    - contribution
  - Seaton Cousins-Baxter
-    - 
+    - contribution
  - Steven Cho
-    - 
+    - contribution
  - Wiktor Tumilowicz
-    - 
+    - contribution
 
 
 
