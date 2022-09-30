@@ -1,12 +1,14 @@
-## Welcome to the SE310-team3 wiki!
+# Welcome to the SE310-team3 wiki!
+
+## Initial release
 
 ### Team Members: 
- - Ou-An Chuang ochu761 
- - Michael McCormack mmcc944 
- - Samantha Mebius samanthamebius 
- - Patrick Oliver poli648 
- - Karan Thakur ktha423
- - Jiazhi Zhou jzho987
+ - Ou-An Chuang - ochu761 
+ - Michael McCormack - mmcc944 
+ - Samantha Mebius - samanthamebius 
+ - Patrick Oliver - poli648 
+ - Karan Thakur - ktha423
+ - Jiazhi Zhou - jzho987
 
 ### Contributions
 
@@ -35,6 +37,16 @@ Reward: Michael McCormack mmcc944, Samantha Mebius samanthamebius, Karan Thakur 
     - Add task functionality
     - Add task pop up
 
+
+## Release 1.0
+
+### Team Members: 
+ - Owen Eng - oeng099
+ - Steven Cho - scho518
+ - Seaton Cousins-Baxter - scou766
+ - Wiktor Tumilowicz - WiktorTumilowicz
+
+### Contributions
 
 
 
