@@ -73,7 +73,7 @@ Same as above
  - Owen Eng - feature implementation
  - Seaton Cousins-Baxter - bugfixing
  - Steven Cho - refactoring, wiki
- - Wiktor Tumilowicz - file structure refactoring
+ - Wiktor Tumilowicz - file structure refactoring, added task persistence
 
 
 
