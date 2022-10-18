@@ -63,6 +63,18 @@ Reward: Michael McCormack mmcc944, Samantha Mebius samanthamebius, Karan Thakur 
     - Fixed dates bug
     - Implemented achievements
 
+## Release 2.0
+
+### Team Members: 
+Same as above
+
+### Contributions
+
+ - Owen Eng - feature implementation
+ - Seaton Cousins-Baxter - bugfixing
+ - Steven Cho - refactoring, wiki
+ - Wiktor Tumilowicz - file structure refactoring
+
 
 
 
