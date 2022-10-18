@@ -73,7 +73,14 @@ Same as above
  - Owen Eng - feature implementation
  - Seaton Cousins-Baxter - bugfixing
  - Steven Cho - refactoring, wiki
- - Wiktor Tumilowicz - file structure refactoring, added task persistence
+ - Wiktor Tumilowicz - file structure refactoring, added task persistence, wiki
+
+### File Structure Refactor Explaination and justification.
+
+ - When we first recieved this project we found it did not work in intellij and was IDE dependent. This was due to the file structure and the lack of good maven usage to mark directories as resources and including images & resources(fxml,css) inside of the source files which are designated for code.
+In order to remedy this we sought out to restructure the project and sort the classes into useful packages. All classes were moved to appropriately named packages. A resource directory was marked in maven. And all resource files were moved into sorted directories inside of the resource directory. And all references to resources(filepaths) were generified relative to the resources directory.
+By doing this we improved the maintainability of the code as the code was no longer in a unmanaged state all inside the same directory. You can now easily navigate between classes and resources. Most importantly, the project is no longer IDE dependent and runs on all IDE's we have tested as filepaths are no longer specific to the project/IDE and are always relative to the resources folder as indicated by maven which leads to a more stable and reliable code base as file paths are now generified and you can predict where the files are intended to be instead of having long file paths beginning in multiple "../../" to go back a directory which is not easy to change. E.g. when the package is relocated this file path is not automatically changed.
+
 
 
 
