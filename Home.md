@@ -70,7 +70,7 @@ Same as above
 
 ### Contributions
 
- - Owen Eng - feature implementation
+ - Owen Eng - feature implementation - added sortByPriority and currentFilterTag implementation
  - Seaton Cousins-Baxter - bugfixing
  - Steven Cho - refactoring, wiki
  - Wiktor Tumilowicz - file structure refactoring, added task persistence, wiki
