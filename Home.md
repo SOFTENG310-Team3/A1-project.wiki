@@ -75,7 +75,7 @@ Same as above
  - Steven Cho - refactoring, wiki
  - Wiktor Tumilowicz - file structure refactoring, added task persistence, wiki
 
-### File Structure Refactor Explaination and justification.
+### File Structure Refactor explaination and justification.
 
 When we first recieved this project we found it did not work in intellij and was IDE dependent. This was due to the file structure and the lack of good maven usage to mark directories as resources and including images & resources(fxml,css) inside of the source files which are designated for code.
 In order to remedy this we sought out to restructure the project and sort the classes into useful packages. All classes were moved to appropriately named packages. A resource directory was marked in maven. All resource files were moved into sorted directories inside of the resource directory. And all references to resources(filepaths) were generified relative to the resources directory who's location is indicated by the maven pom.xml.
